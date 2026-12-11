@@ -1,11 +1,11 @@
 # BookOfLibrary‑Manager
 
 <div align="center">
- <a href="https://github.com/WidowChamber/GFDG/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-b45309?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
+ <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-b45309?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
  <br>
- <a href="#-overview"><img src="https://img.shields.io/badge/OVERVIEW-DOCS-ea580c?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=161b22" alt="OVERVIEW"></a> <a href="#-key-capabilities"><img src="https://img.shields.io/badge/HOTKEYS-SHORTCUTS-db2777?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=161b22" alt="HOTKEYS"></a>
+ <a href="#-overview"><img src="https://img.shields.io/badge/DOWNLOAD-ea580c?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=161b22" alt="OVERVIEW"></a> <a href="#-key-capabilities"><img src="https://img.shields.io/badge/DOWNLOAD-db2777?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=161b22" alt="HOTKEYS"></a>
  <br>
- <a href="#-workflows--usage"><img src="https://img.shields.io/badge/ARCHIVE-READY-16a34a?style=for-the-badge&logo=docker&logoColor=white&labelColor=161b22" alt="ARCHIVE"></a> <a href="#-key-capabilities"><img src="https://img.shields.io/badge/FEATURES-MODULES-4f46e5?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=161b22" alt="FEATURES"></a>
+ <a href="#-workflows--usage"><img src="https://img.shields.io/badge/DOWNLOAD-16a34a?style=for-the-badge&logo=docker&logoColor=white&labelColor=161b22" alt="ARCHIVE"></a> <a href="#-key-capabilities"><img src="https://img.shields.io/badge/DOWNLOAD-4f46e5?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=161b22" alt="FEATURES"></a>
 </div>
 
 **BookOfLibrary‑Manager** is a robust, extensible, and user‑friendly application designed to help libraries, schools, and personal collectors efficiently catalogue, track, and manage their book inventories. Built with modern JavaScript/TypeScript, Node.js, and a flexible plugin architecture, the system can be deployed on‑premise or in the cloud and integrates seamlessly with existing library management workflows. Whether you are a small community library looking for a lightweight solution or a large institution needing advanced reporting and multi‑branch support, BookOfLibrary‑Manager provides the tools you need to keep your collection organized, searchable, and accessible.
